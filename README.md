@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=44&duration=1&pause=100000&color=38BDF8&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Andr%C3%A9s+L%C3%B3pez" alt="Andrés López" />
 
 **Computer Science & Engineering · University of Louisville**<br/>
-Expected graduation: April 2028
+Expected graduation: April 2028 · Seeking a Summer 2027 co-op
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&lines=Systems+%26+low-level+architecture;Building+OxideClean+in+Rust;Shipping+production+web+apps+for+real+clients" alt="Typing SVG" /></a>
 
@@ -18,7 +18,7 @@ Expected graduation: April 2028
 
 ---
 
-Computer Science & Engineering student at the University of Louisville, focused on software development, systems, and low-level architecture. I like understanding how things work under the hood — from digital logic and performant Rust, to shipping production web apps for real clients.
+Computer Science & Engineering student at the University of Louisville, focused on software development, systems, and low-level architecture. I like understanding how things work under the hood — from digital logic and performant Rust, to shipping production web apps for real clients. I'm currently looking for a Summer 2027 co-op in software engineering.
 
 ---
 
