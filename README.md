@@ -46,7 +46,7 @@ Fashion design school in El Salvador with campuses in San Salvador and San Migue
 <tr>
 <td width="50%" valign="top">
 
-#### [OxideClean](https://github.com/feranando0241/Rust-project)
+#### [OxideClean](https://github.com/feranando0241/OxideClean)
 Terminal file scanner and organizer: SHA-256 duplicate detection, document similarity analysis (vocabulary + bigrams), forgotten-file and stale build-folder detection. CI on macOS and Linux.
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
